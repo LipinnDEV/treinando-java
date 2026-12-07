@@ -12,9 +12,7 @@ public class Main {
     }
 
     public static void bubbleSort(int[] numeros) {
-
         int tamanho = numeros.length;
-
         for (int i = 0; i < tamanho - 1; i++) {
 
             boolean houveTroca = false;
