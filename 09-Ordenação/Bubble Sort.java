@@ -21,7 +21,6 @@ public class Main {
 
             for (int j = 0; j < tamanho - 1 - i; j++) {
                 if (numeros[j] > numeros[j + 1]) {
-
                     int temporario = numeros[j];
 
                     numeros[j] = numeros[j + 1];
