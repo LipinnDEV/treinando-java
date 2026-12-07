@@ -3,7 +3,6 @@ public class Main {
     public static void main(String[] args) {
 
         int[] numeros = {5, 2, 8, 1, 3, 9, 4, 7, 6};
-
         System.out.println("Array original:");
         System.out.println(Arrays.toString(numeros));
 
