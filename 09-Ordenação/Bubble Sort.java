@@ -20,7 +20,6 @@ public class Main {
             boolean houveTroca = false;
 
             for (int j = 0; j < tamanho - 1 - i; j++) {
-
                 if (numeros[j] > numeros[j + 1]) {
 
                     int temporario = numeros[j];
