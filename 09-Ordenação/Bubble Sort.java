@@ -5,7 +5,6 @@ public class Main {
         int[] numeros = {5, 2, 8, 1, 3, 9, 4, 7, 6};
         System.out.println("Array original:");
         System.out.println(Arrays.toString(numeros));
-
         bubbleSort(numeros);
 
         System.out.println("\nArray ordenado:");
