@@ -4,7 +4,7 @@ public class ConversorTemperatura {
     Scanner sc = new Scanner(System.in);
         System.out.println("=== Conversor de temperatura ===");
         System.out.print("Digite a temperatura em Celsius: ");
-        
+
     double temperaturaC = sc.nextDouble();
 
     double temperaturaF = (temperaturaC * 1.8) + 32;
